@@ -47,7 +47,7 @@ Source Data → Python Data Processing → MySQL Database → SQL Views → Powe
 
 1. Clone or download the [GitHub repository](https://github.com/phani-lakkaraju/Aerosafe).
 2. Install MySQL Server, MySQL Workbench and Power BI Desktop.
-3. Import the provided database dump (`Dump20261127.sql`) into MySQL using MySQL Workbench.
+3. Import the provided database dump (`Aerosafe_db_sql.zip`) into MySQL using MySQL Workbench.
 4. Verify that the required database tables and SQL views are available.
 5. Open the supplied `Aerosafe_powerbi_visualization.pbix` file in Power BI Desktop.
 6. Configure the MySQL connection and database credentials for your local environment. Install the required MySQL connector if prompted.
